@@ -64,11 +64,7 @@ Go through this checklist to remove all of their personal details.
 | What | Where |
 |---|---|
 | Browser-tab title, description, preview image | `public/index.html` (the `<title>` and all `<meta>` tags) |
-| Intro paragraph | `src/components/Home/Home2.js:16` onward |
-| Social links (GitHub/Twitter/LinkedIn/Instagram) | Twice: `src/components/Home/Home.js:64-94` **and** `src/components/Footer.js:26-56` |
-| Footer name + "SB" initials | `src/components/Footer.js:17` and `:20` |
 | Bio, hobbies, quote | `src/components/About/AboutCard.js:11`, `:28`, `:41` |
-| GitHub calendar username | `src/components/About/Github.js:18` |
 | Projects | `src/components/Projects/Projects.js` (see section 5) |
 | Images | `src/Assets/home-main.svg` (hero illustration), `avatar.svg` (intro), `about.png` (About page), `pre.svg` (loading spinner) |
 | README | `README.md`. The original author asks forks to credit them with a link back to their repo, so keep a line like that. |
@@ -187,7 +183,6 @@ change `<BsGithub />` and the "GitHub" text in `ProjectCards.js`.
 - Page background: `--section-background-color` at the top of `style.css` (lines 2-6, a
   dark gradient). Footer background is `.footer` (`style.css:410`), loading screen is
   `#preloader` (`style.css:35`).
-- GitHub calendar color: `src/components/About/Github.js:21`.
 - Star background (amount, speed, size): `src/components/Particle.js`. Change
   `number.value` (160) for more/fewer stars.
 - Loading-screen time: `src/App.js:26` (`1200` = 1.2 seconds).

@@ -13,38 +13,32 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I’m a Software Engineer who loves transforming ideas into
-              reliable, scalable products. Over time, I’ve explored several
-              technologies and found my passion in building high-performance
-              systems and intuitive user experiences.
+              I’m a Software Engineer and Game Developer who loves transforming ideas into
+              a functioning reality. I like to blend programming with creativity and therefore enjoy gameplay and tools
+              programming to support other creatives on my team and continuously look to improve my code quality.
               <br />
               <br />
               I’m proficient in
               <i>
                 <b className="purple">
                   {" "}
-                  JavaScript, C++, Rust, Node.js, and Java{" "}
+                  C# and Unity{" "}
                 </b>
               </i>
-              — and I enjoy working across both backend and frontend stacks.
+              - and through my recent work experiences I've learnt how to apply AI-assisted programming efficiently. 
+              I am thus able to work both in AI-free teams and teams that utilize AI to aid in development.
               <br />
               <br />
               My key areas of interest include developing
               <i>
                 <b className="purple">
                   {" "}
-                  Web Applications, Blockchain Solutions,{" "}
+                  games (duh), tools to support the dev teams,{" "}
                 </b>
               </i>
-              and exploring new ways to bridge on-chain and off-chain systems.
+              and exploring new ways to build gameplay systems and system architecture.
               <br />
               <br />
-              Whenever possible, I love building projects with
-              <b className="purple"> Node.js </b> and modern frameworks like{" "}
-              <i>
-                <b className="purple">React.js</b> and{" "}
-                <b className="purple">Next.js</b>.
-              </i>
             </p>
           </Col>
           {/* <Col md={4} className="myAvtar">
