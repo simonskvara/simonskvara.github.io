@@ -64,20 +64,12 @@ Go through this checklist to remove all of their personal details.
 | What | Where |
 |---|---|
 | Browser-tab title, description, preview image | `public/index.html` (the `<title>` and all `<meta>` tags) |
-| Tab icon | Replace `public/favicon.png` (keep the file name or update `index.html`) |
-| "Sb." logo top-left | Replace `src/Assets/logo.png` (imported in `src/components/Navbar.js:5`) |
-| Name in the hero | `src/components/Home/Home.js:33` |
-| Typewriter job titles | `src/components/Home/Type.js:8` (the `strings` list) |
 | Intro paragraph | `src/components/Home/Home2.js:16` onward |
 | Social links (GitHub/Twitter/LinkedIn/Instagram) | Twice: `src/components/Home/Home.js:64-94` **and** `src/components/Footer.js:26-56` |
 | Footer name + "SB" initials | `src/components/Footer.js:17` and `:20` |
-| "Blogs" menu link | `src/components/Navbar.js:97` (delete the whole `<Nav.Item>` if you have no blog) |
-| Fork/star button in the menu | `src/components/Navbar.js:107` (points at the original repo; delete that `<Nav.Item>` or link your own) |
 | Bio, hobbies, quote | `src/components/About/AboutCard.js:11`, `:28`, `:41` |
 | GitHub calendar username | `src/components/About/Github.js:18` |
 | Projects | `src/components/Projects/Projects.js` (see section 5) |
-| Resume PDF | `src/Assets/Soumyajit_Behera.pdf`, imported in `src/components/Resume/ResumeNew.js:5` |
-| Unused second resume | `src/Assets/Soumyajit_Behera-BIT_MESRA.pdf` (not used anywhere; delete it) |
 | Images | `src/Assets/home-main.svg` (hero illustration), `avatar.svg` (intro), `about.png` (About page), `pre.svg` (loading spinner) |
 | README | `README.md`. The original author asks forks to credit them with a link back to their repo, so keep a line like that. |
 
