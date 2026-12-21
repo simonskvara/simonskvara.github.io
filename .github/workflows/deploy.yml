@@ -1,0 +1,62 @@
+# Builds the site and publishes it to GitHub Pages on every push to main.
+# You can also run it by hand: GitHub → Actions → "Deploy to GitHub Pages" → Run workflow.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Run one deploy at a time; a newer push waits for the current one to finish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      # base_path is "/my-website" while the site lives at <user>.github.io/my-website,
+      # and "" once a custom domain is set, so the build adapts on its own.
+      - name: Read Pages settings
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Build
+        run: npm run build
+        env:
+          PUBLIC_URL: ${{ steps.pages.outputs.base_path }}
+
+      # GitHub Pages serves 404.html for unknown paths. Making it a copy of the app
+      # lets links like /about and /resume work when opened directly or refreshed.
+      - name: Make page links work on refresh
+        run: cp build/index.html build/404.html
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
