@@ -47,7 +47,6 @@ src/
       AboutCard.js  Bio text, hobbies, quote
       Techstack.js  "Professional Skillset" icon grid
       Toolstack.js  "Tools I use" icon grid
-      Github.js     GitHub contribution calendar
     Projects/
       Projects.js   The list of project cards (edit this to add projects)
       ProjectCards.js  How a single card looks (rarely needs changing)
