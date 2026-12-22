@@ -25,7 +25,7 @@ function AboutCard() {
               <ImPointRight /> Playing Games
             </li>
             <li className="about-activity">
-              <ImPointRight /> Reading books (scifi, fantasy, political)
+              <ImPointRight /> Reading books (scifi, fantasy, political) and Kindle modding
             </li>
             <li className="about-activity">
               <ImPointRight /> Listening to music and collecting vinyls

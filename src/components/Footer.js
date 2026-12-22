@@ -3,7 +3,10 @@ import { Container, Row, Col } from "react-bootstrap";
 import {
   AiFillGithub,
 } from "react-icons/ai";
-import { FaLinkedinIn } from "react-icons/fa";
+import { 
+  FaLinkedinIn,
+  FaItchIo
+} from "react-icons/fa";
 
 function Footer() {
   let date = new Date();
@@ -21,11 +24,19 @@ function Footer() {
           <ul className="footer-icons">
             <li className="social-icons">
               <a
+                href="https://gamaranger.itch.io/"
+                style={{ color: "white" }}
+                target="_blank" 
+                rel="noopener noreferrer">
+                <FaItchIo />
+              </a>
+            </li>
+            <li className="social-icons">
+              <a
                 href="https://github.com/simonskvara"
                 style={{ color: "white" }}
                 target="_blank" 
-                rel="noopener noreferrer"
-              >
+                rel="noopener noreferrer">
                 <AiFillGithub />
               </a>
             </li>
@@ -34,8 +45,7 @@ function Footer() {
                 href="https://www.linkedin.com/in/simon-skvara"
                 style={{ color: "white" }}
                 target="_blank" 
-                rel="noopener noreferrer"
-              >
+                rel="noopener noreferrer">
                 <FaLinkedinIn />
               </a>
             </li>
