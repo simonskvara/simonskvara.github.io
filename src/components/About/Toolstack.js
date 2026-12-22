@@ -1,29 +1,33 @@
 import React from "react";
 import { Col, Row } from "react-bootstrap";
-import macOs from "../../Assets/TechIcons/Apple MacOSX.svg";
-import chrome from "../../Assets/TechIcons/Google Chrome.svg";
 import vsCode from "../../Assets/TechIcons/vscode.svg";
-import intelliJ from "../../Assets/TechIcons/intellij-idea.svg";
+import rider from "../../Assets/TechIcons/rider.svg";
+import vs from "../../Assets/TechIcons/visualstudio.svg";
+import claude from "../../Assets/TechIcons/claude.svg";
+import miro from "../../Assets/TechIcons/miro.svg";
 
 function Toolstack() {
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
-      <Col xs={4} md={2} className="tech-icons">
-        <img src={macOs} alt="macOs" className="tech-icon-images" />
-        <div className="tech-icons-text">Mac Os</div>
+      <Col xs={4} md={2} className="tech-icons ">
+        <img src={vsCode} alt="VS Code" className="tech-icon-images" />
+        <div className="tech-icons-text">VS Code</div>
       </Col>
       <Col xs={4} md={2} className="tech-icons ">
-        <img src={chrome} alt="Chrome" className="tech-icon-images" />
-        <div className="tech-icons-text">Google Chrome</div>
+        <img src={vs} alt="Visual Studio" className="tech-icon-images" />
+        <div className="tech-icons-text">Visual Studio</div>
       </Col>
       <Col xs={4} md={2} className="tech-icons ">
-        <img src={vsCode} alt="vsCode" className="tech-icon-images" />
-        <div className="tech-icons-text">Vs Code</div>
+        <img src={rider} alt="JetBrains Rider" className="tech-icon-images" />
+        <div className="tech-icons-text">JetBrains Rider</div>
       </Col>
-
       <Col xs={4} md={2} className="tech-icons ">
-        <img src={intelliJ} alt="go" className="tech-icon-images" />
-        <div className="tech-icons-text">IntelliJ</div>
+        <img src={miro} alt="Miro" className="tech-icon-images" />
+        <div className="tech-icons-text">Miro</div>
+      </Col>
+      <Col xs={4} md={2} className="tech-icons ">
+        <img src={claude} alt="Claude" className="tech-icon-images" />
+        <div className="tech-icons-text">Claude</div>
       </Col>
     </Row>
   );
