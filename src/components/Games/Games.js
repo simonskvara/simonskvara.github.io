@@ -1,13 +1,11 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "../Projects/ProjectCards";
-import Particle from "../Particle";
 import novusdeus from "../../Assets/Projects/novusdeus.jpg"
 
 function Games() {
   return (
     <Container fluid className="project-section">
-      <Particle />
       <Container>
         <h1 className="project-heading">
           My <strong className="purple">Games</strong>
