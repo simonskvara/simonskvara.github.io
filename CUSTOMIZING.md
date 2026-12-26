@@ -174,8 +174,7 @@ To support another site, add a line to the `links` list in `ProjectCards.js`.
 - **The palette** is at the top of `src/style.css`: `--jasper-red`, `--chromium-green` and
   `--dusky-green`, plus two darker shades of dusky green for backgrounds (`--bg`, `--bg-deep`).
   Change them there and most of the site follows.
-- `--imp-text-color` (same place) drives every `className="purple"` highlight. The class name
-  is left over from the old theme; it is now green.
+- `--imp-text-color` (same place) drives every `className="highlight"` text highlight.
 - Semi-transparent colors (card glows, outlines, scrolled navbar) are still typed as `rgba(` or
   8-digit hex in `style.css`. The loading spinner color is inside `src/Assets/pre.svg`.
 - Page background gradient: `src/index.css`. `--section-background-color` in `style.css` is an

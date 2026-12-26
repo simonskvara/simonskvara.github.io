@@ -10,7 +10,7 @@ function Home2() {
         <Row>
           <Col md={8} className="home-about-description">
             <h1 style={{ fontSize: "2.6em" }}>
-              LET ME <span className="purple"> INTRODUCE </span> MYSELF
+              LET ME <span className="highlight"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
               I’m a Software Engineer and Game Developer who loves transforming ideas into
@@ -20,7 +20,7 @@ function Home2() {
               <br />
               I’m proficient in
               <i>
-                <b className="purple">
+                <b className="highlight">
                   {" "}
                   C# and Unity{" "}
                 </b>
@@ -31,7 +31,7 @@ function Home2() {
               <br />
               My key areas of interest include developing
               <i>
-                <b className="purple">
+                <b className="highlight">
                   {" "}
                   games (duh), tools to support the dev teams,{" "}
                 </b>

@@ -8,12 +8,12 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hello World! I’m <span className="purple">Simon Skvara (Šimon Škvára)</span>{" "}
-            from <span className="purple">Prague, Czech Republic</span>.
+            Hello World! I’m <span className="highlight">Simon Skvara (Šimon Škvára)</span>{" "}
+            from <span className="highlight">Prague, Czech Republic</span>.
             <br />
             I’m currently working as a{" "}
-            <span className="purple">Game Programmer</span> at{" "}
-            <span className="purple">Torpor Games</span> based in Berlin, Germany.
+            <span className="highlight">Game Programmer</span> at{" "}
+            <span className="highlight">Torpor Games</span> based in Berlin, Germany.
             <br />
             <br />
             Outside of coding, I love engaging in activities that keep me

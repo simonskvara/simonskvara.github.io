@@ -23,7 +23,7 @@ html {
   --imp-text-color: var(--chromium-green);
 }
 
-.purple {
+.highlight {
   color: var(--imp-text-color) !important;
 }
 

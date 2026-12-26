@@ -8,7 +8,7 @@ function Games() {
     <Container fluid className="project-section">
       <Container>
         <h1 className="project-heading">
-          My <strong className="purple">Games</strong>
+          My <strong className="highlight">Games</strong>
         </h1>
         <p style={{ color: "white" }}>
           Here are a few games I've worked on recently.
