@@ -38,7 +38,6 @@ src/
   components/       One file per piece of the page
     Navbar.js       Top menu + logo
     Footer.js       Bottom bar (name, copyright, social links)
-    Particle.js     Moving star background
     Home/
       Home.js       Hero (name), the big illustration, "Find me on" links
       Home2.js      "Let me introduce myself" paragraph + avatar
@@ -172,16 +171,15 @@ To support another site, add a line to the `links` list in `ProjectCards.js`.
 
 ## 6. Colors and look
 
-- **The main accent purple:** `src/style.css:14`, `--imp-text-color: #c770f0;`. This
-  drives every `className="purple"` highlight.
-- Many other purples are typed straight into `style.css` (search the file for `#` and
-  `rgba(`): navbar hover, buttons, card glows, scrollbar, the menu "fork" button. Use your
-  editor's Find & Replace to swap the palette.
-- Page background: `--section-background-color` at the top of `style.css` (lines 2-6, a
-  dark gradient). Footer background is `.footer` (`style.css:410`), loading screen is
-  `#preloader` (`style.css:35`).
-- Star background (amount, speed, size): `src/components/Particle.js`. Change
-  `number.value` (160) for more/fewer stars.
+- **The palette** is at the top of `src/style.css`: `--jasper-red`, `--chromium-green` and
+  `--dusky-green`, plus two darker shades of dusky green for backgrounds (`--bg`, `--bg-deep`).
+  Change them there and most of the site follows.
+- `--imp-text-color` (same place) drives every `className="purple"` highlight. The class name
+  is left over from the old theme; it is now green.
+- Semi-transparent colors (card glows, outlines, scrolled navbar) are still typed as `rgba(` or
+  8-digit hex in `style.css`. The loading spinner color is inside `src/Assets/pre.svg`.
+- Page background gradient: `src/index.css`. `--section-background-color` in `style.css` is an
+  overlay on the Games and Resume pages.
 - Loading-screen time: `src/App.js:26` (`1200` = 1.2 seconds).
 
 ---

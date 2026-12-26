@@ -35,7 +35,7 @@ function AboutCard() {
             </li>
           </ul>
 
-          <p style={{ color: "rgb(155 126 172)" }}>
+          <p style={{ color: "var(--chromium-green)" }}>
             "I know that I know nothing."{" "}
           </p>
           <footer className="blockquote-footer">Socrates</footer>
