@@ -8,7 +8,7 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hello World! I’m <span className="highlight">Simon Skvara (Šimon Škvára)</span>{" "}
+            Hello World! I’m <span className="highlight">Šimon Škvára</span>{" "}
             from <span className="highlight">Prague, Czech Republic</span>.
             <br />
             I’m currently working as a{" "}

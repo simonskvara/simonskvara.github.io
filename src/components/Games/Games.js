@@ -22,7 +22,7 @@ function Games() {
           <ProjectCard
             imgPath={novusdeus}
             title="Novus Deus"
-            description="An side-scroller action game set in a dystopian world where you rescue your sister from a techno-religious cult. Developed by me and a few friends. On this game I did almost all the coding - gameplay and combat, enemy and boss behavior, save system, scene management. This game was created in Unity and I used C# for coding."
+            description="A side-scroller action game set in a dystopian world where you rescue your sister from a techno-religious cult. Developed by me and a few friends. On this game I did almost all the coding - gameplay and combat, enemy and boss behavior, save system, scene management. This game was created in Unity and I used C# for coding."
             steamLink="https://store.steampowered.com/app/5299850/"
           />
         </Col>
@@ -32,7 +32,7 @@ function Games() {
           <ProjectCard
             imgPath={suzerain}
             title="Suzerain"
-            description="A political, heavy narrative, interactive visual novel where you take control of a President and you choose how to govern the country. Developed by Torpor Games. I took part in porting the game to consoles (Switch, Xbox, PS5), implementing localization and am one of the main programmers on its new DLC's (The Neutral Lens and Galmland) where I implement needed features and gameplay elements."
+            description="A political, heavy narrative, interactive visual novel where you take control of a President and you choose how to govern the country. Developed by Torpor Games. I took part in porting the game to consoles (Switch, Xbox, PS5), implementing localization and am one of the main programmers on its new DLCs (The Neutral Lens and Galmland) where I implement needed features and gameplay elements."
             steamLink="https://store.steampowered.com/app/1207650/"
           />
         </Col>
