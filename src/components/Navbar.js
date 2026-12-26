@@ -2,13 +2,13 @@ import React, { useState } from "react";
 import Navbar from "react-bootstrap/Navbar";
 import Nav from "react-bootstrap/Nav";
 import Container from "react-bootstrap/Container";
-// import logo from "../Assets/logo.png";
+import logo from "../Assets/logo.png";
 import { Link } from "react-router-dom";
 import {
   AiOutlineHome,
-  AiOutlineFundProjectionScreen,
   AiOutlineUser,
 } from "react-icons/ai";
+import { IoGameControllerOutline } from "react-icons/io5";
 
 import { CgFileDocument } from "react-icons/cg";
 
@@ -40,7 +40,7 @@ function NavBar() {
           onClick={() => updateExpanded(false)}
           className="d-flex"
         >
-          {/* <img src={logo} className="img-fluid logo" alt="brand" /> */}
+          <img src={logo} className="img-fluid logo" alt="brand" />
         </Navbar.Brand>
         <Navbar.Toggle
           aria-controls="responsive-navbar-nav"
@@ -73,13 +73,13 @@ function NavBar() {
             <Nav.Item>
               <Nav.Link
                 as={Link}
-                to="/project"
+                to="/games"
                 onClick={() => updateExpanded(false)}
               >
-                <AiOutlineFundProjectionScreen
+                <IoGameControllerOutline
                   style={{ marginBottom: "2px" }}
                 />{" "}
-                Projects
+                Games
               </Nav.Link>
             </Nav.Item>
 

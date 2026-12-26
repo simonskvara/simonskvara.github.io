@@ -30,11 +30,11 @@ public/
   index.html        Browser-tab title + link-preview text (meta tags)
   favicon.png       The little tab icon
 src/
-  App.js            List of pages (routes): /, /about, /project, /resume
+  App.js            List of pages (routes): /, /about, /games, /resume
   style.css         Almost all styling and colors
   Assets/           Every image, icon and the resume PDF
     TechIcons/      SVG logos used on the About page
-    Projects/       Screenshots for the project cards
+    Projects/       Screenshots for the game cards
   components/       One file per piece of the page
     Navbar.js       Top menu + logo
     Footer.js       Bottom bar (name, copyright, social links)
@@ -47,8 +47,9 @@ src/
       AboutCard.js  Bio text, hobbies, quote
       Techstack.js  "Professional Skillset" icon grid
       Toolstack.js  "Tools I use" icon grid
+    Games/
+      Games.js      The list of game cards (edit this to add games)
     Projects/
-      Projects.js   The list of project cards (edit this to add projects)
       ProjectCards.js  How a single card looks (rarely needs changing)
     Resume/
       ResumeNew.js  Shows and downloads the resume PDF
@@ -62,10 +63,7 @@ Go through this checklist to remove all of their personal details.
 
 | What | Where |
 |---|---|
-| Browser-tab title, description, preview image | `public/index.html` (the `<title>` and all `<meta>` tags) |
-| Bio, hobbies, quote | `src/components/About/AboutCard.js:11`, `:28`, `:41` |
-| Projects | `src/components/Projects/Projects.js` (see section 5) |
-| Images | `src/Assets/home-main.svg` (hero illustration), `avatar.svg` (intro), `about.png` (About page), `pre.svg` (loading spinner) |
+| Images | `avatar.svg` (intro), `about.png` (About page), `pre.svg` (loading spinner) |
 | README | `README.md`. The original author asks forks to credit them with a link back to their repo, so keep a line like that. |
 
 ---
@@ -141,9 +139,9 @@ Bugs in the original you'll probably want to fix while you're there:
 
 ---
 
-## 5. Adding or changing a project
+## 5. Adding or changing a game
 
-In `src/components/Projects/Projects.js`:
+In `src/components/Games/Games.js`:
 
 1. Put a screenshot in `src/Assets/Projects/` (e.g. `mygame.png`, roughly 16:9 so cards
    line up).
@@ -156,19 +154,19 @@ In `src/components/Projects/Projects.js`:
    <Col md={4} className="project-card">
      <ProjectCard
        imgPath={myGame}
-       isBlog={false}
        title="My Game"
        description="What it is, what you did, what it was made with."
        ghLink="https://github.com/you/my-game"
-       demoLink="https://you.itch.io/my-game"
+       steamLink="https://store.steampowered.com/app/123456"
+       itchLink="https://you.itch.io/my-game"
      />
    </Col>
    ```
-   Leave out `demoLink` and the Demo button disappears.
+   `ghLink`, `steamLink` and `itchLink` are all optional: each one adds its button, and a
+   card with none of them has no buttons.
 4. Delete the original author's six blocks and their screenshot imports/files.
 
-The button on each card always shows a GitHub icon. If you'd rather link to e.g. itch.io,
-change `<BsGithub />` and the "GitHub" text in `ProjectCards.js`.
+To support another site, add a line to the `links` list in `ProjectCards.js`.
 
 ---
 
@@ -190,15 +188,15 @@ change `<BsGithub />` and the "GitHub" text in `ProjectCards.js`.
 
 ## 7. Adding a whole new page
 
-1. Create `src/components/Games/Games.js` (copy `Projects.js` as a starting point and
-   rename the function to `Games`).
+1. Create `src/components/Blog/Blog.js` (copy `Games.js` as a starting point and
+   rename the function to `Blog`).
 2. In `src/App.js`, import it and add a route next to the others (lines 38-42):
    ```js
-   import Games from "./components/Games/Games";
+   import Blog from "./components/Blog/Blog";
    ...
-   <Route path="/games" element={<Games />} />
+   <Route path="/blog" element={<Blog />} />
    ```
-3. In `src/components/Navbar.js`, copy one `<Nav.Item>` block and point it at `to="/games"`.
+3. In `src/components/Navbar.js`, copy one `<Nav.Item>` block and point it at `to="/blog"`.
 
 ---
 
