@@ -13,7 +13,7 @@ function AboutCard() {
             <br />
             I’m currently working as a{" "}
             <span className="highlight">Game Programmer</span> at{" "}
-            <span className="highlight">Torpor Games</span> based in Berlin, Germany.
+            <span className="highlight">Torpor Games</span> based in <span className="highlight">Berlin, Germany</span>.
             <br />
             <br />
             Outside of coding, I love engaging in activities that keep me

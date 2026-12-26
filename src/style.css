@@ -23,6 +23,10 @@ html {
   --imp-text-color: var(--chromium-green);
 }
 
+.jasper-red{
+  color: var(--jasper-red)
+}
+
 .highlight {
   color: var(--imp-text-color) !important;
 }
@@ -545,7 +549,7 @@ button:focus {
   box-shadow: none !important;
 }
 .project-heading {
-  color: white !important;
+  color: var(--jasper-red) !important;
   font-size: 2.3em !important;
   font-weight: 500 !important;
   padding-top: 10px !important;

@@ -48,7 +48,7 @@ function Home() {
       <Container>
         <Row style={{ paddingTop: "50px", paddingBottom: "80px" }}>
           <Col md={12} className="home-about-social">
-            <h1>Find Me On</h1>
+            <h1 className="jasper-red">Find Me On</h1>
             <p>
               Feel free to connect with me
             </p>

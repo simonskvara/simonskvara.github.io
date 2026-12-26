@@ -8,10 +8,10 @@ function Games() {
     <Container fluid className="project-section">
       <Container>
         <h1 className="project-heading">
-          My <strong className="highlight">Games</strong>
+          My Games
         </h1>
         <p style={{ color: "white" }}>
-          Here are a few games I've worked on recently.
+          Here are a few games I've worked on myself or while working.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
 
